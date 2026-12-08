@@ -4,7 +4,7 @@
 
 **HackXpress 2026 · Theme: WebXpress** · Organised by Tech Club, Rathinam Deemed to be University – Sunstone
 
-🔗 **Live demo:** `https://<your-github-username>.github.io/careconnect/`
+🔗 **Live demo:** `https://<your-github-subaharini>.github.io/careconnect/`
 📦 **Repository:** `https://github.com/<your-github-username>/careconnect`
 
 ---
